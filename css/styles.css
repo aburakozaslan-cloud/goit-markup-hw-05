@@ -467,12 +467,14 @@ border-radius: 4px;
 display: flex;
 flex-direction: column;
 position: relative;
+box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.14),
+    0px 1px 3px rgba(0, 0, 0, 0.12),
+    0px 2px 1px rgba(0, 0, 0, 0.2);
 }
 
 .is-open {
 
-display: flex ;
-
+display: flex;
 }
 
 .close-btn {
@@ -616,6 +618,26 @@ transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
 
 text-decoration: underline;
 color: #4D5AE5;
+
+}
+
+
+.form-input:focus-within{
+outline: none;
+border-color: #4D5AE5;
+transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-wrap:focus-within .icon-input {
+transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  fill: #4D5AE5 ;
+
+}
+
+.modal-area:focus-within {
+transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+outline: none;
+  border-color: #4D5AE5;
 
 }
 
